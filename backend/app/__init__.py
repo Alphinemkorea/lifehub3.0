@@ -1,12 +1,12 @@
 import os
 from flask import Flask, jsonify
-from backend.app.extensions import db, cors, migrate
-from backend.app.api.auth import auth_bp
-from backend.app.api.dashboard_api import dashboard_bp
-from backend.app.api.health import health_bp
-from backend.app.api.finance import finance_bp
-from backend.app.api.ai import ai_bp
-from backend.app.routes.api import routes_bp
+from .extensions import db, cors, migrate
+from .api.auth import auth_bp
+from .api.dashboard_api import dashboard_bp
+from .api.health import health_bp
+from .api.finance import finance_bp
+from .api.ai import ai_bp
+from .routes.api import routes_bp
 
 def create_app(config_class=None):
     app = Flask(__name__, instance_relative_config=True)
