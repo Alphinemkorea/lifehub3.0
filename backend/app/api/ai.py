@@ -1,5 +1,5 @@
 from flask import Blueprint, request, jsonify
-from backend.app.services.gemini_service import (
+from app.services.gemini_service import (
     generate_ai_chat,
     generate_proactive_insights,
     clarify_goal_service,
