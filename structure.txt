@@ -1,0 +1,40 @@
+lifehub2.0/
+│
+├── __pycache__/                  # Python compiled bytecode cache (auto-generated)
+├── app/                          # Frontend web application (React / Vite UI components)
+│   ├── src/
+│   │   ├── components/           # UI modules (Analytics, Finance, Health, Social, AI, etc.)
+│   │   ├── data/                 # Initial mock data and life presets
+│   │   ├── utils/                # Storage, state synchronization, and helpers
+│   │   ├── App.jsx               # Main React Application shell
+│   │   ├── main.jsx              # React DOM entry point
+│   │   └── index.css             # Tailwind CSS global styles
+│   ├── index.html                # Single Page Application HTML template
+│   └── package.json              # Node.js dependencies and build scripts
+│
+├── backend/                      # Python / Flask API server modules
+│   ├── __init__.py               # Application factory & blueprint registration
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   ├── ai.py                 # LifeHub AI Advisor & Proactive Insights endpoints
+│   │   ├── health.py             # Server status and health check
+│   │   └── data.py               # Data sync & backup endpoints
+│   ├── services/
+│   │   ├── __init__.py
+│   │   └── gemini_service.py     # Google Gemini 3.7 Flash AI client integration
+│   └── models/
+│       ├── __init__.py
+│       └── database.py           # SQLite / SQLAlchemy data models
+│
+├── migrations/                   # Database versioning & migration scripts (Alembic / Flask-Migrate)
+│   └── README.md                 # Migration guidelines
+│
+├── venv/                         # Python isolated virtual environment (ignored in git)
+│
+├── .env                          # Local environment variables & secrets (GEMINI_API_KEY, PORT, etc.)
+├── .gitignore                    # Git rules ignoring venv, __pycache__, node_modules, .env
+├── config.py                     # Python environment settings and configuration classes
+├── README.md                     # Complete project overview, architecture & setup guide
+├── requirements.txt              # Python package dependencies (Flask, google-genai, etc.)
+├── run.py                        # Python server entry point (python run.py)
+└── structure.txt                 # Project hierarchy specification

@@ -1,0 +1,28 @@
+services:
+  # Option 1: Python Flask Backend on Render
+  - type: web
+    name: lifehub-backend-python
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn \"backend:create_app()\" --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: FLASK_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+
+  # Option 2: Node.js Fullstack Server on Render
+  - type: web
+    name: lifehub-fullstack-node
+    env: node
+    buildCommand: "npm install && npm run build"
+    startCommand: "npm start"
+    envVars:
+      - key: NODE_VERSION
+        value: 20.0.0
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
